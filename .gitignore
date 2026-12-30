@@ -1,0 +1,48 @@
+# Roblox
+*.rbxm
+*.rbxmx
+*.rbxl
+*.rbxlx
+build/
+output/
+
+# Blender
+*.blend
+*.blend1
+*.blend2
+.blend/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.env
+.env.local
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Logs, caches and temp
+*.log
+*.tmp
+*.temp
+*.cache
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
